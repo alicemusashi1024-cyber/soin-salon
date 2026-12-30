@@ -78,12 +78,13 @@ section{padding-block:88px;scroll-margin-top:90px}
 
 /* sub page head */
 .page-head{position:relative;padding:0;overflow:hidden;background:var(--bg2)}
-.page-head > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right 30%;opacity:.55}
+.page-head > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right 88%;opacity:.7}
+.page-head > img[src*="banner-concept"]{object-position:right 55%}
 .page-head::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,248,246,.95) 0%,rgba(251,248,246,.7) 45%,rgba(251,248,246,.1) 80%)}
 .page-head .wrap{position:relative;z-index:1;padding-block:72px 64px;max-width:1240px}
 .page-head .inner{padding-left:clamp(0px,7vw,110px)}
 .page-head h1{font-size:clamp(26px,3.4vw,38px);letter-spacing:.14em;border-left:1px solid var(--rose);padding-left:24px;line-height:1.6}
-.page-head p{margin-top:14px;padding-left:25px;font-size:14px;color:var(--sub)}
+.page-head p{max-width:40em;margin-top:14px;padding-left:25px;font-size:14px;color:var(--sub)}
 .crumb{list-style:none;padding:0;margin:0 0 18px;display:flex;gap:10px;font-size:12px;color:var(--sub)}
 .crumb li+li::before{content:"／";margin-right:10px;color:var(--line)}
 .crumb a{text-decoration:none}
@@ -247,6 +248,7 @@ footer nav a:hover{color:var(--wine)}
   .hero-txt{padding:30px 0 40px}
   .hero h1{padding-left:18px}
   .hero .lead,.hero .btn-row{padding-left:19px}
+  .page-head::after{background:linear-gradient(90deg,rgba(251,248,246,.92) 0%,rgba(251,248,246,.72) 60%,rgba(251,248,246,.35) 100%)}
   .page-head .wrap{padding-block:48px 44px}
   .page-head h1{padding-left:18px}
   .page-head p{padding-left:19px}
